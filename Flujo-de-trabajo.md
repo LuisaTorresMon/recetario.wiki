@@ -1,3 +1,1 @@
-* Lista 1
-* Lista 2
-* Lista 3
+https://github.com/LuisaTorresMon/recetario/wiki/semana-5
